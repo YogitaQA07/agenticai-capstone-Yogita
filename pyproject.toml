@@ -1,0 +1,28 @@
+[project]
+name = "intelligent-invoice-reconciliation-agent"
+version = "0.1.0"
+description = "Agentic AI project for intelligent invoice and expense reconciliation."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "AgenticAI", email = "contact@example.com" }
+]
+license = { text = "MIT" }
+classifiers = [
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License"
+]
+
+[project.dependencies]
+pydantic = "^2.7"
+python-multipart = "^0.0.6"
+rich = "^14.0"
+fastapi = "^0.110.0"
+uvicorn = { extras = ["standard"], version = "^0.23.0" }
+
+[project.optional-dependencies]
+all = ["pytest", "httpx"]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
